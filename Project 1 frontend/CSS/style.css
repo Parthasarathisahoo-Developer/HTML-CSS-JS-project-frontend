@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    color: #333;
+    background: #ffffff;
+}
+
+/* Header */
+header {
+    background: #e23744;
+    padding: 15px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+header ul li a,
+header ul li {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+header ul li:hover a,
+header ul li:hover {
+    text-decoration: underline;
+}
+
+/* Hero section */
+main section:first-child {
+    min-height: 80vh;
+    background: url("../img/bg.png") no-repeat center / cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+main section:first-child img {
+    width: 260px;
+}
+
+main section:first-child p {
+    font-size: 32px;
+    color: #ffffff;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+main section:first-child input {
+    width: 60%;
+    max-width: 600px;
+    padding: 14px 18px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+/* Features section */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px 40px;
+    background: #f8f8f8;
+}
+
+.feature-card {
+    background: #ffffff;
+    width: 300px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+}
+
+.feature-card img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3 {
+    color: #e23744;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background: #eeeeee;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #666;
+}
